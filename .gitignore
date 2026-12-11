@@ -1,0 +1,21 @@
+# MIMIC-III is credentialed data (PhysioNet data use agreement).
+# Nothing patient-level may ever enter this repository.
+/dataset
+/workspace
+*.csv
+*.csv.gz
+*.gz
+*.pickle
+*.pkl
+*.parquet
+*.feather
+*.npy
+*.npz
+
+# Python and editor
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+.DS_Store
+.vscode/
