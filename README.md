@@ -159,6 +159,12 @@ reports/     decision memo
 - Li, Y., Wehbe, R. M., Ahmad, F. S., Wang, H., and Luo, Y. (2022). Clinical-Longformer and
   Clinical-BigBird: Transformers for long clinical sequences. arXiv:2201.11838.
 
+## License
+
+The code is released under the [MIT License](LICENSE). The license covers this repository's
+code and aggregate results only. It grants no rights to MIMIC-III, which stays under the
+PhysioNet credentialed data use agreement.
+
 ## About
 
 Fara Rahimi. Built from an MSc Digital Health thesis at Deggendorf Institute of Technology

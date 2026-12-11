@@ -3,6 +3,7 @@ name = "vitalnote-ml"
 version = "0.1.0"
 description = "Multimodal ICU mortality prediction on MIMIC-III (code only, no data)"
 authors = ["Fara Rahimi"]
+license = "MIT"
 readme = "README.md"
 packages = [{ include = "vitalnote", from = "src" }]
 
