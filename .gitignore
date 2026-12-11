@@ -12,6 +12,9 @@
 *.npy
 *.npz
 
+# Exception: small aggregate result tables (the pre-commit guard caps them at 100 rows)
+!results/*.csv
+
 # Python and editor
 __pycache__/
 *.py[cod]
