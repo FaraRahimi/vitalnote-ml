@@ -90,10 +90,7 @@ and a fixed seed (a re-run reproduces every result file exactly). The thesis lev
   discharge summaries and undated notes removed to prevent leakage, joined per stay and
   embedded with Clinical-Longformer (768 dimensions; long text is split into overlapping
   4,096-token chunks).
-- **Models:** XGBoost and LightGBM with class weighting for the 6% death rate. The thesis also
-  tried a two-branch neural network (notebook `05-cnn`; despite the name it is a fully
-  connected network, not a convolutional one). It reached AUROC 0.937 on its own split, below
-  the boosted trees, so it was not carried forward.
+- **Models:** XGBoost and LightGBM with class weighting for the 6% death rate.
 - **Evaluation** (`06-evaluation`): AUROC with 95% bootstrap intervals, AUPRC, and SHAP
   importance (aggregate only).
 - **Decision analysis** (`07-decision`): alert-level sweep, three named alert levels,
