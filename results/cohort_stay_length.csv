@@ -1,0 +1,5 @@
+stay_length,stays,icu_deaths,hospital_deaths,icu_mortality,hospital_mortality
+under 1 day,5028,<10,115,suppressed,0.0229
+1 to 4 days (thesis cohort),22185,1344,1958,0.0606,0.0883
+over 4 days,9724,2018,2473,0.2075,0.2543
+no stay length recorded,<10,<10,<10,suppressed,suppressed
