@@ -1,0 +1,4 @@
+alert_level,threshold,alerts_per_100,deaths_caught_per_100,deaths_missed_per_100,recall,precision,alerts_per_caught_death,suppressed
+Catch most (recall at least 0.90),0.01,16.6751,5.9373,0.7327,0.8902,0.3561,2.8085,False
+Balanced (best F1),0.3,6.4174,4.6993,1.9707,0.7045,0.7323,1.3656,False
+Low workload (at most 5 alerts per 100),0.44,5.3057,4.1688,2.5013,0.625,0.7857,1.2727,False

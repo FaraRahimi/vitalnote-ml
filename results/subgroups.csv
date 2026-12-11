@@ -1,0 +1,11 @@
+facet,group,stays,deaths,auroc,auroc_ci_low,auroc_ci_high,mortality,recall,precision,alerts_per_100,note
+All,All test stays,3958,264,0.9534,0.9398,0.9667,0.0667,0.7045,0.7323,6.4174,
+age_band,18-44,557,18,0.9963,0.9916,0.9996,0.0323,,,,balanced-level metrics suppressed (count under 10)
+age_band,45-64,1393,82,0.9642,0.9405,0.9839,0.0589,0.7561,0.7848,5.6712,
+age_band,65-79,1157,84,0.9493,0.9232,0.971,0.0726,0.6667,0.6829,7.0873,
+age_band,80+,851,80,0.9126,0.8731,0.9457,0.094,0.675,0.7105,8.9307,
+sex,Female,1728,111,0.9461,0.921,0.9687,0.0642,0.6667,0.6981,6.1343,
+sex,Male,2230,153,0.9589,0.9429,0.9733,0.0686,0.732,0.7568,6.6368,
+admission_type,Elective,706,14,0.9675,0.9173,0.9969,0.0198,,,,balanced-level metrics suppressed (count under 10)
+admission_type,Emergency,3153,243,0.9506,0.9356,0.9649,0.0771,0.716,0.728,7.5801,
+admission_type,Urgent,99,<10,,,,,,,,too few deaths to score
